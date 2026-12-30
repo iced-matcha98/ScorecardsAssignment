@@ -1,6 +1,7 @@
 caption::first-letter,
 td::first-letter{
 font-size:18px;
-background-color: #CBC3E3;
 }
- 
+body {
+ background-color: #CBC3E3;
+}
