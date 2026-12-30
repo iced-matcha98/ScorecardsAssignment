@@ -2,6 +2,8 @@ caption::first-letter,
 td::first-letter{
 font-size:18px;
 }
-body {
+html,body {
  background-color: #CBC3E3;
+ min-height: 5000px;
+ margin:0px;
 }
