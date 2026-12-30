@@ -1,6 +1,5 @@
-body {
-::first-letter 
-font-size="18px;"
-background-color="#CBC3E3;"
+body::first-letter{
+font-size:18px;
+background-color: #CBC3E3;
 }
  
